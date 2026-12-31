@@ -1,0 +1,32 @@
+{
+  "cli_version": "0.180.0",
+  "date": "2026-12-31",
+  "commands": [
+    "codex plugin marketplace add <package-root> --json",
+    "codex plugin add deep-spec@deep-spec --json",
+    "codex plugin list --marketplace deep-spec --json"
+  ],
+  "marketplace_add": {
+    "marketplaceName": "deep-spec",
+    "alreadyAdded": false
+  },
+  "plugin_add": {
+    "pluginId": "deep-spec@deep-spec",
+    "name": "deep-spec",
+    "marketplaceName": "deep-spec",
+    "version": "1.0.0",
+    "authPolicy": "ON_INSTALL"
+  },
+  "result": {
+    "pluginId": "deep-spec@deep-spec",
+    "version": "1.0.0",
+    "installed": true,
+    "enabled": true
+  },
+  "installed_tree_contains": [
+    "skills/deep-spec/SKILL.md",
+    "skills/deep-spec/references/",
+    "skills/deep-spec/assets/",
+    "skills/deep-spec/scripts/brief_lint.py"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "deep-spec",
+  "owner": {
+    "name": "andrewlxy",
+    "url": "https://github.com/andrewlxy"
+  },
+  "description": "Marketplace for the Deep Spec plugin: requirements inquiry, expert depth, and evidence-led execution.",
+  "plugins": [
+    {
+      "name": "deep-spec",
+      "displayName": "Deep Spec",
+      "source": ".",
+      "description": "Clarify the real problem before executing, then prove the result with evidence.",
+      "category": "Productivity",
+      "tags": [
+        "requirements",
+        "clarification",
+        "research",
+        "evidence"
+      ]
+    }
+  ]
+}

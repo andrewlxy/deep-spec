@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "deep-spec",
+  "version": "1.0.0",
+  "description": "Turn vague or ambitious requests into decision-ready, evidence-backed briefs through one-question-at-a-time inquiry and expert-level depth.",
+  "author": {
+    "name": "andrewlxy",
+    "url": "https://github.com/andrewlxy"
+  },
+  "homepage": "https://github.com/andrewlxy/deep-spec",
+  "repository": "https://github.com/andrewlxy/deep-spec",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "plugin",
+    "requirements",
+    "clarification",
+    "research",
+    "evidence",
+    "decision-brief"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Deep Spec",
+        "shortDescription": "Clarify the real problem before executing, then prove the result with evidence.",
+        "longDescription": "Deep Spec turns vague or ambitious requests into a decision-ready brief through one-question-at-a-time inquiry, domain terminology, expert-level depth moves, and an evidence ledger. It works in ChatGPT, Codex, Claude Code, DeepSeek Harness, and other Agent Skills hosts.",
+        "developerName": "andrewlxy",
+        "category": "Productivity",
+        "websiteURL": "https://github.com/andrewlxy/deep-spec",
+        "defaultPrompt": [
+          "Use Deep Spec to clarify my goal and ask me one high-leverage question before doing anything.",
+          "Use Deep Spec to turn a vague request into an evidence-backed decision brief."
+        ],
+        "brandColor": "#0F766E",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

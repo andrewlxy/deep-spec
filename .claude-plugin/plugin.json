@@ -1,0 +1,23 @@
+{
+  "name": "deep-spec",
+  "displayName": "Deep Spec",
+  "version": "1.0.0",
+  "description": "Turn vague or ambitious requests into decision-ready, evidence-backed briefs through one-question-at-a-time inquiry and expert-level depth.",
+  "author": {
+    "name": "andrewlxy",
+    "url": "https://github.com/andrewlxy"
+  },
+  "homepage": "https://github.com/andrewlxy/deep-spec",
+  "repository": "https://github.com/andrewlxy/deep-spec",
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "keywords": [
+    "agent-skills",
+    "plugin",
+    "requirements",
+    "clarification",
+    "research",
+    "evidence",
+    "decision-brief"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "tool": "claude plugin validate --strict --profile directory .",
+  "cli_version": "2.1.358",
+  "date": "2026-12-31",
+  "exit_code": 0,
+  "success": true,
+  "strict": true,
+  "manifest_errors": [],
+  "manifest_warnings": [],
+  "directory_findings": [],
+  "directory_failure": null,
+  "provided_skills": [
+    "deep-spec:deep-spec"
+  ],
+  "marketplace_add": "Successfully added marketplace: deep-spec (declared in user settings)",
+  "plugin_install": "Successfully installed plugin: deep-spec@deep-spec (scope: user)",
+  "installed_entry": {
+    "id": "deep-spec@deep-spec",
+    "version": "1.0.0",
+    "scope": "user",
+    "enabled": true
+  }
+}

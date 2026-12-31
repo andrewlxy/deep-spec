@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "mode": "final",
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "sections_found": 10,
+    "sections_required": 10,
+    "success_fields": 5,
+    "expert_moves": 3,
+    "evidence_rows": 11,
+    "question_marks": 1
+  },
+  "file": "examples/decision-brief.example.md"
+}

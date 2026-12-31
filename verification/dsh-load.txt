@@ -1,0 +1,29 @@
+DeepSeek Harness (DSH) skill load record
+Date: 2026-12-31
+DSH version: 0.4.0-rc.2
+
+Installation:
+  .agents/skills/deep-spec -> ../../deep-spec/skills/deep-spec
+  The link lives in the DSH project root; the target is the canonical skill in
+  this repository.
+
+Observation 1:
+  After installation, the running DSH skill catalog exposed "deep-spec" with
+  its name and description. The catalog entry matched the skill's SKILL.md.
+
+Observation 2:
+  Calling the DSH skill tool with {"name": "deep-spec"} returned the complete
+  deep-spec skill instructions and its resource base directory. The loaded
+  instructions contained the protocol headings for alignment, elicitation,
+  Vocabulary Lift, success contract, depth, evidence, and host adaptation.
+
+Observation 3:
+  Fresh-context subagent runs for the behavior eval reported loading deep-spec
+  when asked directly. Their self-reports (YES/NO) are recorded in the
+  transcripts under verification/runtime/.
+
+Limits:
+  This proves that DSH discovered and loaded the skill. It does not prove that
+  every future model response will follow it. Auto-triggering on an unlabeled
+  ambitious strategy prompt was observed to miss once before the description
+  gained more specific trigger language; see docs/verification.md.

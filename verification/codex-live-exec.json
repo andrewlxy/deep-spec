@@ -1,0 +1,11 @@
+{
+  "cli_version": "0.180.0",
+  "date": "2026-12-31",
+  "command": "codex exec --ephemeral --skip-git-repo-check -s read-only --model gpt-6-astra --json -o ../codex-smoke-last.txt '请只回复 OK'",
+  "result": "turn.failed",
+  "http_status": 403,
+  "error_code": "codex_workspace_access_denied",
+  "message": "Unauthorized: Contact your ChatGPT workspace administrator for access.",
+  "model_output": false,
+  "interpretation": "The plugin was installed and enabled, but the ChatGPT backend rejected the model call for this workspace. This is not evidence of a manifest or skill-content failure, and it is not a live behavior pass."
+}

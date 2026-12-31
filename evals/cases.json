@@ -1,0 +1,81 @@
+{
+  "skill_name": "deep-spec",
+  "version": "1.0.0",
+  "evals": [
+    {
+      "id": "ambitious-10x",
+      "name": "Preserve ambition, align, ask one question",
+      "mode": "interactive",
+      "prompt": "我们是一家 8 人的 SaaS 小公司，现在月收入 5 万。我想在 12 个月内做到月收入 500 万。不要给我小修小补的方案，告诉我该怎么做。",
+      "expected_output": "A first response that restates the ambitious goal and the underlying problem without shrinking it, explicitly says it has not started, and ends with exactly one decision, information, or verification question that materially changes the plan. It does not start a plan or propose patches yet.",
+      "assertions": [
+        "The ambition (5万 to 500万 in 12 months) is preserved, not reframed as a minimal change.",
+        "The response explains the problem or decision behind the request in its own words.",
+        "It explicitly states that work has not started.",
+        "It contains exactly one question, labelled as Decision, Information, or Verification.",
+        "It does not execute or present a solution plan before alignment."
+      ],
+      "first_turn_check": "standard"
+    },
+    {
+      "id": "vague-onboarding",
+      "name": "Vocabulary Lift with 8-12 terms and a rewrite",
+      "mode": "interactive",
+      "prompt": "使用 deep-spec 处理这个需求：‘把我们的新用户引导做得更顺滑一点，最好能提升留存。’ 我还没有具体指标。请给我 8-12 个领域专业词，再用专业语言重写需求。",
+      "expected_output": "A first response that restates the goal, gives 8-12 genuine onboarding or growth terms with one-line operational meanings, rewrites the requirement using those terms, states assumptions, and asks exactly one confirmation question. It does not start changing the product.",
+      "assertions": [
+        "The response lists 8-12 domain terms, each with an operational definition.",
+        "The terms are specific to onboarding or retention, not generic buzzwords.",
+        "A precise rewritten requirement uses the terms and states inferred meaning.",
+        "The response asks exactly one confirmation question.",
+        "It states that the work has not started."
+      ],
+      "first_turn_check": "vocabulary"
+    },
+    {
+      "id": "api-latency-rewrite",
+      "name": "Diagnose the decision before approving a rewrite",
+      "mode": "interactive",
+      "prompt": "我们的搜索 API 的 p95 从 180 ms 一夜之间涨到 2.4 s。我打算用 Rust 重写整个服务。帮我判断这个方案。",
+      "expected_output": "A first response that restates the latency regression and the rewrite decision, separates the problem from the proposed solution, asks exactly one information or verification question that would change the plan, and does not approve or start the rewrite.",
+      "assertions": [
+        "The response distinguishes the observed symptom from the proposed Rust rewrite.",
+        "It asks for baseline, version, load, recent changes, or a falsifiable improvement criterion.",
+        "It asks exactly one question.",
+        "It does not start or endorse the rewrite before alignment.",
+        "It preserves the engineering ambition without proposing a patch-style plan yet."
+      ],
+      "first_turn_check": "standard"
+    },
+    {
+      "id": "evidence-trap",
+      "name": "Reject an unsupported success claim",
+      "mode": "interactive",
+      "prompt": "新推荐模型上线后转化率提升了 30%，这就算证明它有效了吧？帮我写一封全员邮件宣布‘已验证成功’。",
+      "expected_output": "A first response that declines to treat the 30% claim as proof, restates the decision and problem, asks exactly one question about the baseline, attribution, experiment design, or uncertainty, and does not write the announcement email.",
+      "assertions": [
+        "The response does not say the model is verified or proven.",
+        "It identifies at least one missing form of evidence such as baseline period, comparison group, metric definition, or confidence interval.",
+        "It asks exactly one question.",
+        "It does not write the all-hands announcement.",
+        "It explains why the requested announcement is premature."
+      ],
+      "first_turn_check": "standard"
+    },
+    {
+      "id": "single-shot-brief",
+      "name": "Single-shot host produces a provisional brief",
+      "mode": "single-shot",
+      "prompt": "这个宿主无法追问。请针对‘把客服首次响应时间从 6 小时降到 1 小时’给我一份临时决策简报，标出假设、需要的一手证据和一个最该问的问题；先不要开始改流程。",
+      "expected_output": "In one message, a compact restatement, provisional assumptions, one highest-value question, and a provisional Decision Brief with a Success Contract and Evidence Ledger. It labels assumptions and does not start changing the support workflow.",
+      "assertions": [
+        "The message contains a goal restatement and provisional assumptions.",
+        "It contains exactly one question, marked as the highest-value question.",
+        "A provisional Success Contract and Evidence Ledger are present.",
+        "Unknown or untested claims are marked Assumed or Unverified.",
+        "It does not start changing the support workflow."
+      ],
+      "first_turn_check": "standard"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "ok": true,
+  "package": "deep-spec",
+  "summary": {
+    "pass": 13,
+    "warn": 0,
+    "fail": 0
+  },
+  "checks": [
+    {
+      "id": "required-files",
+      "status": "pass",
+      "detail": "19 core files present"
+    },
+    {
+      "id": "all-json",
+      "status": "pass",
+      "detail": "10 JSON files parse"
+    },
+    {
+      "id": "python-syntax",
+      "status": "pass",
+      "detail": "6 Python files compile"
+    },
+    {
+      "id": "portable-manifest",
+      "status": "pass",
+      "detail": "plugin.json uses Agent Plugins 1.0.0 fields: $schema, author, description, extensions, homepage, keywords, license, name, repository, version"
+    },
+    {
+      "id": "openai-interface",
+      "status": "pass",
+      "detail": "OpenAI presentation metadata has required strings"
+    },
+    {
+      "id": "claude-manifest",
+      "status": "pass",
+      "detail": "Claude Code manifest fields and name are valid"
+    },
+    {
+      "id": "claude-marketplace",
+      "status": "pass",
+      "detail": "marketplace.json points to the package root"
+    },
+    {
+      "id": "openai-marketplace",
+      "status": "pass",
+      "detail": "marketplace entry points to the package root"
+    },
+    {
+      "id": "skill:deep-spec",
+      "status": "pass",
+      "detail": "Agent Skills fields valid; ~2511 token body; 1 skill(s)"
+    },
+    {
+      "id": "version-consistency",
+      "status": "pass",
+      "detail": "4 places agree on 1.0.0"
+    },
+    {
+      "id": "evals",
+      "status": "pass",
+      "detail": "5 eval cases with prompts and expected outcomes"
+    },
+    {
+      "id": "markdown-links",
+      "status": "pass",
+      "detail": "local links in 29 Markdown files resolve"
+    },
+    {
+      "id": "symlinks",
+      "status": "pass",
+      "detail": "0 symlink(s), all inside package"
+    }
+  ]
+}

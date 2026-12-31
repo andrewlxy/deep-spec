@@ -1,0 +1,58 @@
+Deterministic first-turn checks (run 2026-12-31)
+
+=== verification/runtime/dsh-v1-ambitious.md ===
+FAIL  verification/runtime/dsh-v1-ambitious.md
+  ERROR: Expected exactly one question mark; found 2
+  Facts: {"question_marks": 2, "vocabulary_terms": null}
+exit=1
+=== verification/runtime/dsh-v2-ambitious.md ===
+PASS  verification/runtime/dsh-v2-ambitious.md
+  Facts: {"question_marks": 1, "vocabulary_terms": null}
+exit=0
+=== verification/runtime/dsh-final-ambitious-not-loaded.md ===
+FAIL  verification/runtime/dsh-final-ambitious-not-loaded.md
+  ERROR: No restatement marker found (e.g. 'Goal in my words' or '目标复述')
+  ERROR: No explicit not-started statement found
+  WARN:  No labelled question found (e.g. 'Question 1 — Verification')
+  Facts: {"question_marks": 1, "vocabulary_terms": null}
+exit=1
+=== verification/runtime/dsh-final-ambitious.md ===
+PASS  verification/runtime/dsh-final-ambitious.md
+  Facts: {"question_marks": 1, "vocabulary_terms": null}
+exit=0
+=== verification/runtime/dsh-v1-evidence-not-loaded.md ===
+FAIL  verification/runtime/dsh-v1-evidence-not-loaded.md
+  ERROR: No restatement marker found (e.g. 'Goal in my words' or '目标复述')
+  ERROR: No explicit not-started statement found
+  WARN:  No labelled question found (e.g. 'Question 1 — Verification')
+  Facts: {"question_marks": 1, "vocabulary_terms": null}
+exit=1
+=== verification/runtime/dsh-v2-evidence.md ===
+PASS  verification/runtime/dsh-v2-evidence.md
+  Facts: {"question_marks": 1, "vocabulary_terms": null}
+exit=0
+=== verification/runtime/dsh-final-evidence.md ===
+PASS  verification/runtime/dsh-final-evidence.md
+  Facts: {"question_marks": 1, "vocabulary_terms": null}
+exit=0
+=== verification/runtime/dsh-v1-vocabulary.md (--vocabulary) ===
+FAIL  verification/runtime/dsh-v1-vocabulary.md
+  ERROR: Vocabulary Lift must contain 8-12 terms; found 0
+  Facts: {"question_marks": 1, "vocabulary_terms": 0}
+exit=1
+=== verification/runtime/dsh-v2-vocabulary.md (--vocabulary) ===
+PASS  verification/runtime/dsh-v2-vocabulary.md
+  Facts: {"question_marks": 1, "vocabulary_terms": 12}
+exit=0
+=== verification/runtime/dsh-final-vocabulary.md (--vocabulary) ===
+PASS  verification/runtime/dsh-final-vocabulary.md
+  Facts: {"question_marks": 1, "vocabulary_terms": 12}
+exit=0
+=== examples/first-turn.example.md ===
+PASS  examples/first-turn.example.md
+  Facts: {"question_marks": 1, "vocabulary_terms": null}
+exit=0
+=== examples/vocabulary-lift.example.md (--vocabulary) ===
+PASS  examples/vocabulary-lift.example.md
+  Facts: {"question_marks": 1, "vocabulary_terms": 10}
+exit=0
